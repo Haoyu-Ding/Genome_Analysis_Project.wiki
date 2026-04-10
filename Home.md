@@ -3,7 +3,7 @@
 This project investigates how the Enterococcus faecium E745 isolated from vancomycin-resistant clinical survives and proliferates in human blood. I will use a combination of complete genome sequencing, transcriptome profiling (RNA-seq), and high-throughput transposon insertion sequencing (Tn-seq) in order to identify genes and metabolic pathways essential for growth in human serum.
 ## Type of sample and data
 | DATA | Tissue | Stage | Tool |
-| :--- | :--- | :--- | :--- |
+| ----- | ----- | ----- | ---- |
 | WGS | *Enterococcus faecium* E745 culture | - | Illumina HiSeq, PacBio RS II, Oxford Nanopore MinION |
 | RNA-seq | *Enterococcus faecium* E745 culture (grown in BHI and human serum) | Mid-exponential phase | Illumina HiSeq 2500 |
 | Tn-seq | *Enterococcus faecium* E745 transposon mutant library (grown in BHI and human serum) | - | Illumina HiSeq 2500 |
