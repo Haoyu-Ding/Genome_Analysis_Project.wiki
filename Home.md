@@ -29,7 +29,7 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | 27/3 | 2 | Seminar | Complete | - | - | 2h |
 | 08/4 | 4 | Workshop | Complete | - | - | 4h |
 | 10/4 | 4 | Project Plan | Complete | - | - | 4h |
-| 13/4 | 4 | Reads Quality Control | Incomplete | PacBio | NanoPlot | 4h |
+| 13/4 | 4 | Reads Quality Control | Incomplete | PacBio | FastQC | 4h |
 | 14/4 | 1 | Preprocessing | Incomplete | PacBio | Nanofilt | 1h |
 | 15/4 | 8 | Genome Assembly | Incomplete | PacBio | Flye | 8h |
 | 16/4 | 4 | Checkpoint of Genome Assembly | Incomplete | - | - | 4h |
