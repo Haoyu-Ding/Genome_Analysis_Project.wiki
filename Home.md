@@ -12,7 +12,7 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | Analysis | Software | Type |
 |----------|----------|------|
 | Reads Quality Control | FastQC | RNA |
-| Reads preprocessing | Nanoplot | RNA |
+| Reads preprocessing | Trimmomatic | RNA |
 | DNA assembly | Canu | PacBio |
 | Assembly evaluation | QUAST | Fasta |
 | Genome Comparison | MummerPlot | Fasta |
