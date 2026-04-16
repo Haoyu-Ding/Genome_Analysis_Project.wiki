@@ -32,18 +32,18 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | 13/4 | 1 | Reads Quality Control | Complete | PacBio | FastQC | 1h |
 | 14/4 | 1 | Preprocessing | Complete | PacBio | Nanofilt | 1h |
 | 15/4 | 8 | Genome Assembly | Incomplete | PacBio | Flye | 8h |
-| 16/4 | 4 | Checkpoint of Genome Assembly | Incomplete | - | - | 4h |
+| 16/4 | 4 | Mandatory Lab Genome Assembly | Incomplete | - | - | 4h |
 | 21/4 | 1 | Genome Evaluation | Incomplete | Fasta | QUAST | 5min |
 | 23/4 | 1 | Genome Comparison | Incomplete | Fasta | MummerPlot | 1min |
 | 24/4 | 1 | Annotation | Incomplete | Fasta | Prokka | 5min |
-| 28/4 | 4 | Checkpoint of Annotation | Incomplete | - | - | 4h |
+| 28/4 | 4 | Mandatory Lab Annotation | Incomplete | - | - | 4h |
 | 5/5 | 1 | RNA Mapping | Incomplete | Bacterial RNA | BWA | 1h |
-| 11/5 | 4 | Checkpoint of RNA Mapping | Incomplete | - | - | 4h |
+| 11/5 | 4 | Mandatory Lab RNA Mapping | Incomplete | - | - | 4h |
 | 13/5 | 12 | Read counting | Incomplete | BAM | featureCounts | 12h |
 | 14/5 | 4 | SNP calling | Incomplete | SAM | BCFtools | 4h |
 | 15/5 | 7 | DE analysis | Incomplete | RNA | Htseq, DESeq2 | 7h |
 | 17/5 | 1 | Visualization | Incomplete | Genome, BAM | IGV | 1h |
-| 19/5 | 4 | Checkpoint of DE analysis | Incomplete | - | - | 4h |
+| 19/5 | 4 | Mandatory Lab DE analysis | Incomplete | - | - | 4h |
 | 22/5 | 5 | Wiki | Incomplete | - | - | 5h |
 | 26/5 | 7 | Project Presentation | Incomplete | - | - | 7h |
 
