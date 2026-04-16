@@ -11,13 +11,13 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 # Analysis/Software
 | Analysis | Software | Type |
 |----------|----------|------|
-| Reads Quality Control | FastQC | PacBio |
-| Reads preprocessing | Nanoplot | PacBio |
+| Reads Quality Control | FastQC | RNA |
+| Reads preprocessing | Nanoplot | RNA |
 | DNA assembly | Flye | PacBio |
 | Assembly evaluation | QUAST | Fasta |
 | Genome Comparison | MummerPlot | Fasta |
-| RNA mapping | BWA | Bacterial RNA |
-| Annotation | Prokka | Bacteria |
+| RNA mapping | BWA | RNA |
+| Annotation | Prokka | Fasta |
 | Differential Expression Analysis | Htseq, DESeq2，featureCounts | RNA |
 | Visualization | IGV | Genome, BAM |
 | SNP calling | BCFtools | SAM |
