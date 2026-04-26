@@ -48,8 +48,9 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | 26/5 | 7 | Project Presentation | Incomplete | - | - | 7h |
 
 # Data Management Plan
-<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/df6020b1-614a-450c-90cb-f891127758d3" />
+<img width="2922" height="1738" alt="image" src="https://github.com/user-attachments/assets/67448464-03b9-4a07-9377-741610722441" />
 
 # Organization Plan
-<img width="412" height="700" alt="截屏2026-04-21 02 21 46" src="https://github.com/user-attachments/assets/ca221ad8-fa10-4923-8eb9-87c27c3e9cb9" />
+<img width="1038" height="1100" alt="image" src="https://github.com/user-attachments/assets/ac8a2f2f-649d-4a41-9ea2-e57366714984" />
+
 
