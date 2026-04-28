@@ -14,7 +14,7 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | Reads Quality Control | FastQC | RNA |
 | Reads preprocessing | Trimmomatic | RNA |
 | DNA assembly | Canu | PacBio |
-| Assembly evaluation | QUAST | Fasta |
+| Synteny evaluation | QUAST | Fasta |
 | Genome Comparison | MummerPlot | Fasta |
 | RNA mapping | BWA | DNA&Bacterial RNA |
 | Annotation | Prokka | Fasta |
@@ -31,7 +31,7 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | 15/4 | 8 | Genome Assembly | Complete | PacBio | Canu | 8h |
 | 16/4 | 4 | Mandatory Lab Genome Assembly | Complete | - | - | 4h |
 | 21/4 | 1 | Genome Evaluation | Complete | Fasta | QUAST | 5min |
-| 23/4 | 1 | Genome Comparison | Complete | Fasta | MummerPlot | 1min |
+| 23/4 | 1 | Synteny Comparison | Complete | Fasta | MummerPlot | 1min |
 | 24/4 | 1 | Annotation | Complete | Fasta | Prokka | 5min |
 | 28/4 | 4 | Mandatory Lab Annotation | Incomplete | - | - | 4h |
 | 1/5 | 1 | Reads Quality Control | Incomplete | RNA | FastQC | 1h |
