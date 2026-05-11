@@ -35,8 +35,8 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | 24/4 | 1 | Annotation | Complete | Fasta | Prokka | 5min |
 | 28/4 | 4 | Mandatory Lab Annotation | Incomplete | - | - | 4h |
 | 1/5 | 1 | Reads Quality Control | Complete | RNA | FastQC | 1h |
-| 2/5 | 1 | Preprocessing | Incomplete | RNA | Trimmomatic | 1h |
-| 3/5 | 1 | Reads Quality Control | Incomplete | RNA | FastQC | 1h |
+| 2/5 | 1 | Preprocessing | Complete | RNA | Trimmomatic | 1h |
+| 3/5 | 1 | Reads Quality Control | Complete | RNA | FastQC | 1h |
 | 5/5 | 1 | RNA Mapping | Incomplete | DNA&Bacterial RNA | BWA | 1h |
 | 11/5 | 4 | Mandatory Lab RNA Mapping | Incomplete | - | - | 4h |
 | 13/5 | 12 | Read counting | Incomplete | BAM | featureCounts | 12h |
