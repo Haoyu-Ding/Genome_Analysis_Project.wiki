@@ -37,11 +37,11 @@ This project investigates how the Enterococcus faecium E745 isolated from vancom
 | 1/5 | 1 | Reads Quality Control | Complete | RNA | FastQC | 1h |
 | 2/5 | 1 | Preprocessing | Complete | RNA | Trimmomatic | 1h |
 | 3/5 | 1 | Reads Quality Control | Complete | RNA | FastQC | 1h |
-| 5/5 | 1 | RNA Mapping | Incomplete | DNA&Bacterial RNA | BWA | 1h |
+| 5/5 | 1 | RNA Mapping | Complete | DNA&Bacterial RNA | BWA | 1h |
 | 11/5 | 4 | Mandatory Lab RNA Mapping | Incomplete | - | - | 4h |
-| 13/5 | 12 | Read counting | Incomplete | BAM | featureCounts | 12h |
+| 13/5 | 12 | Read counting | Incomplete | BAM | Htseq | 12h |
 | 14/5 | 4 | SNP calling | Incomplete | SAM | BCFtools | 4h |
-| 15/5 | 7 | DE analysis | Incomplete | RNA | Htseq, DESeq2 | 7h |
+| 15/5 | 7 | DE analysis | Incomplete | RNA | DESeq2 | 7h |
 | 17/5 | 1 | Visualization | Incomplete | Genome&BAM | IGV | 1h |
 | 19/5 | 4 | Mandatory Lab DE analysis | Incomplete | - | - | 4h |
 | 22/5 | 5 | Wiki | Incomplete | - | - | 5h |
